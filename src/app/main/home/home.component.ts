@@ -5,7 +5,7 @@ import { AuthStore } from 'src/app/core/store/auth/auth.store';
 import { BatchWriteService, BATCH_WRITE_SERVICE } from 'src/app/core/store/batch-write.service';
 import { NavbarComponent } from 'src/app/shared/navbar/navbar.component';
 import { GreetingComponent } from 'src/app/main/home/greeting/greeting.component'
-
+import { WeeklyGoalsComponent } from './weekly-goals/weekly-goals.component';
 @Component({
   selector: 'app-home',
   templateUrl: './home.component.html',
@@ -15,7 +15,8 @@ import { GreetingComponent } from 'src/app/main/home/greeting/greeting.component
   animations: HomeAnimations,
   imports: [
     NavbarComponent,
-    GreetingComponent
+    GreetingComponent,
+    WeeklyGoalsComponent,
   ]
 })
 export class HomeComponent implements OnInit {
